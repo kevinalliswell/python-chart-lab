@@ -1,0 +1,7 @@
+numpy
+pandas
+psutil
+PyQt5
+PyQtChart
+pyqtgraph
+pyecharts

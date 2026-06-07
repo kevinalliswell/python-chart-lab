@@ -1,0 +1,9 @@
+[project]
+name = "python-chart-lab"
+version = "0.1.0"
+description = "Python charting experiments with PyQtGraph, QtChart, and pyecharts."
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.ruff]
+line-length = 100
